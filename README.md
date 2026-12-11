@@ -27,13 +27,13 @@
 
 接好后系统自动识别为 **`HD WebCam`**（VID `13D3` / PID `784B`），无需安装任何驱动。
 
+> ⚠️ 直接从外部 Type-C 供电**不行**。详见 [docs/wiring.md](docs/wiring.md)。
+
 两个视角，都是**点亮补光灯**的接法，笔尖接触**不同触点**：
 
 | 点亮补光灯方法（正面） | 点亮补光灯方法（侧面） |
 |:---:|:---:|
 | ![补光灯接法-正面](docs/images/09-demo-wiring.jpg) | ![补光灯接法-侧面](docs/images/10-demo-typec.jpg) |
-
-> ⚠️ 直接从外部 Type-C 供电**不行**。详见 [docs/wiring.md](docs/wiring.md)。
 
 ### 系统识别结果
 
