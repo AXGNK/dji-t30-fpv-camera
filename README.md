@@ -25,9 +25,11 @@
 
 ![针脚定义标注](docs/images/06-pinout-annotated.jpg)
 
-实测接线照片：① 红色表笔给主板供 5V，② Type-C 线接电脑。
+实测接线两个视角，同一套接法 —— 供电走引线，数据走标准 USB 线：
 
-![接线演示](docs/images/09-demo-wiring.jpg)
+| 表笔供 5V | USB 线直插 Type-C |
+|:---:|:---:|
+| ![接线演示](docs/images/09-demo-wiring.jpg) | ![Type-C 直插](docs/images/11-demo-typec.jpg) |
 
 接好后系统自动识别为 **`HD WebCam`**（VID `13D3` / PID `784B`），无需安装任何驱动。
 
