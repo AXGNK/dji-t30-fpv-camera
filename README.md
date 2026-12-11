@@ -68,6 +68,30 @@
 
 ---
 
+## 外观与拆解
+
+<p align="center">
+  <img src="docs/images/01-exploded-view.jpg" width="255">
+  <img src="docs/images/02-mainboard-typec.jpg" width="255">
+  <img src="docs/images/03-led-board.jpg" width="255">
+</p>
+<p align="center">
+  <img src="docs/images/04-housing.jpg" width="255">
+  <img src="docs/images/05-inner-assembly.jpg" width="255">
+</p>
+
+| 图 | 内容 |
+|---|---|
+| ① 整机分解 | 外壳两半、主板、sensor 小板、镜头模组 |
+| ② 主板与 Type-C | 24pin 沉板座、蓝色导热垫、4 线排线、`R200` |
+| ③ 补光灯板正面 | 4 颗 LED、2 颗 10µH 电感、镜头组件 |
+| ④ 外壳 | 铝合金散热鳍片壳 + 镜头/补光开孔面 |
+| ⑤ 内部装配 | 壳体内腔、主板、排线走向 |
+
+> 注：拆机时密封圈已破坏，**IP67 不可恢复**。
+
+---
+
 ## 实测规格
 
 | 格式 | 分辨率 | 帧率 | 色彩范围 |
