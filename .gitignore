@@ -1,0 +1,16 @@
+# 临时文件
+*.tmp
+*.log
+~$*
+
+# 采集样本
+*.avi
+*.mp4
+*.jpg
+*.png
+!docs/images/*.jpg
+!docs/images/*.png
+
+# 系统
+Thumbs.db
+.DS_Store
