@@ -25,11 +25,11 @@
 
 ![针脚定义标注](docs/images/06-pinout-annotated.jpg)
 
-实测接线两个视角，同一套接法 —— 供电走引线，数据走标准 USB 线：
+实测接线两个视角：左图是**出图接法**，右图是**点亮补光灯**的触点位置。
 
-| 表笔供 5V | USB 线直插 Type-C |
+| 表笔供 5V | 点亮补光灯方法 |
 |:---:|:---:|
-| ![接线演示](docs/images/09-demo-wiring.jpg) | ![Type-C 直插](docs/images/10-demo-typec.jpg) |
+| ![接线演示](docs/images/09-demo-wiring.jpg) | ![补光灯触点](docs/images/10-demo-typec.jpg) |
 
 接好后系统自动识别为 **`HD WebCam`**（VID `13D3` / PID `784B`），无需安装任何驱动。
 
