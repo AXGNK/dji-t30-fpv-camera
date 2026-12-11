@@ -29,7 +29,7 @@
 
 | 表笔供 5V | USB 线直插 Type-C |
 |:---:|:---:|
-| ![接线演示](docs/images/09-demo-wiring.jpg) | ![Type-C 直插](docs/images/11-demo-typec.jpg) |
+| ![接线演示](docs/images/09-demo-wiring.jpg) | ![Type-C 直插](docs/images/10-demo-typec.jpg) |
 
 接好后系统自动识别为 **`HD WebCam`**（VID `13D3` / PID `784B`），无需安装任何驱动。
 
